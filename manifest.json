@@ -1,0 +1,14 @@
+{
+  "name": "Funnel Graph JS (Community Viz)",
+  "organization": "Jean / Grape Mídia",
+  "description": "Funil estilizado usando funnel-graph-js via Community Visualization.",
+  "supportUrl": "https://github.com/greghub/funnel-graph-js",
+  "devMode": true,
+  "components": {
+    "viz": {
+      "script": "index.js",
+      "html": "index.html",
+      "css": "style.css"
+    }
+  }
+}

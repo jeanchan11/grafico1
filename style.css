@@ -1,0 +1,9 @@
+/* Estilização mínima. 
+   Cores do funnel são herdadas da lib; você pode sobrescrever aqui se quiser. */
+.funnel .chart .area-path {
+  opacity: 0.9;
+}
+.funnel .label { 
+  font-family: Roboto, Inter, Arial, sans-serif;
+  fill: #6B7280;
+}
